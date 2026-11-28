@@ -31,6 +31,5 @@ These scripts define the analyses; this README does not claim specific results.
 
 ## Project files
 
-- [`Sales_Dashboard.pbix`](Sales_Dashboard.pbix): Power BI report file.
 - [`sql/row_count.sql`](sql/row_count.sql): Query to count rows in the imported table.
 - [`sql/kpi_queries.sql`](sql/kpi_queries.sql): Sales and customer KPI queries.
