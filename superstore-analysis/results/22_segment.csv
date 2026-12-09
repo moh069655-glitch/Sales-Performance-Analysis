@@ -1,0 +1,4 @@
+Segment,orders,customers,sales,profit,avg_discount,margin_pct,sales_share_pct,avg_discount_pct
+Consumer,2586,409,1161401.34,134119.21,0.16,11.55,50.56,15.81
+Corporate,1514,236,706146.37,91979.13,0.16,13.03,30.74,15.82
+Home Office,909,148,429653.15,60298.68,0.15,14.03,18.7,14.71

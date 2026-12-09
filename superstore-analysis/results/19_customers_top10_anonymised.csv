@@ -1,0 +1,11 @@
+Customer,Segment,orders,sales,profit,units,margin_pct,avg_discount_pct
+Top 1,Corporate,5,19052.22,8981.32,42,47.14,11.67
+Top 2,Consumer,6,15117.34,6976.1,71,46.15,9.44
+Top 3,Consumer,9,14142.33,5757.41,87,40.71,6.36
+Top 4,Consumer,6,12873.3,5622.43,50,43.68,1.82
+Top 5,Consumer,10,14473.57,5444.81,73,37.62,24.0
+Top 6,Home Office,4,14595.62,4703.79,36,32.23,8.0
+Top 7,Consumer,4,8954.02,3899.89,34,43.55,12.0
+Top 8,Corporate,12,8181.26,3038.63,84,37.14,8.75
+Top 9,Consumer,6,6608.45,2884.62,33,43.65,6.67
+Top 10,Home Office,8,8350.87,2869.08,57,34.36,15.38

@@ -1,0 +1,18 @@
+Sub-Category,Category,sales,sales_share_pct,profit,margin_pct,orders,units,avg_discount_pct,loss_line_share_pct
+Copiers,Technology,149528.03,6.51,55617.82,37.2,68,234,16.18,0.0
+Phones,Technology,330007.05,14.37,44515.73,13.49,814,3289,15.46,15.3
+Accessories,Technology,167380.32,7.29,41936.64,25.05,718,2976,7.85,11.74
+Paper,Office Supplies,78479.21,3.42,34053.57,43.39,1191,5178,7.49,0.0
+Binders,Office Supplies,203412.73,8.85,30221.76,14.86,1316,5974,37.23,40.25
+Chairs,Furniture,328449.1,14.3,26590.17,8.1,576,2356,17.02,38.09
+Storage,Office Supplies,223843.61,9.74,21278.83,9.51,777,3158,7.47,19.03
+Appliances,Office Supplies,107532.16,4.68,18138.01,16.87,451,1729,16.65,14.38
+Furnishings,Furniture,91705.16,3.99,13059.14,14.24,877,3563,13.83,17.45
+Envelopes,Office Supplies,16476.4,0.72,6964.18,42.27,249,906,8.03,0.0
+Art,Office Supplies,27118.79,1.18,6527.79,24.07,731,3000,7.49,0.0
+Labels,Office Supplies,12486.31,0.54,5546.25,44.42,346,1400,6.87,0.0
+Machines,Technology,189238.63,8.24,3384.76,1.79,112,440,30.61,38.26
+Fasteners,Office Supplies,3024.28,0.13,949.52,31.4,215,914,8.2,5.53
+Supplies,Office Supplies,46673.54,2.03,-1189.1,-2.55,187,647,7.68,17.37
+Bookcases,Furniture,114880.0,5.0,-3472.56,-3.02,224,868,21.11,47.81
+Tables,Furniture,206965.53,9.01,-17725.48,-8.56,307,1241,26.13,63.64

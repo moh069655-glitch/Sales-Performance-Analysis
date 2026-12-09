@@ -1,0 +1,5 @@
+Ship Mode,lines,orders,sales,sales_share_pct,profit,margin_pct,avg_ship_days,avg_discount_pct,loss_line_share_pct
+Standard Class,5968,2994,1358215.74,59.12,164088.79,12.08,5.01,16.0,19.65
+Second Class,1945,964,459193.57,19.99,57446.64,12.51,3.24,13.89,15.78
+First Class,1538,787,351428.42,15.3,48969.84,13.93,2.18,16.46,19.05
+Same Day,543,264,128363.12,5.59,15891.76,12.38,0.04,15.24,18.05

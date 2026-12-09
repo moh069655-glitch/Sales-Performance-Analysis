@@ -1,0 +1,9 @@
+step,rows_before,rows_after,rows_removed,note
+Read source file (raw data rows),10800,9994,806,dropped 806 lines that did not have 21 fields (trailing non-data lines in the public mirror)
+Strip whitespace and empty strings,9994,9994,0,
+Parse dates as MM/DD/YYYY,9994,9994,0,
+"Cast Sales, Quantity, Discount, Profit to numbers",9994,9994,0,
+Check duplicate order lines and duplicate Row IDs,9994,9994,0,"1 line(s) repeat every field except Row ID and 0 Row ID(s) repeat; both kept, see README data quality note"
+Keep rows where Ship Date is on or after Order Date,9994,9994,0,
+Keep rows with Quantity > 0 and Sales > 0,9994,9994,0,
+Keep rows with Discount between 0 and 1,9994,9994,0,
