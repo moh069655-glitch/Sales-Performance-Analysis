@@ -1,0 +1,513 @@
+{
+  "cleaning": [
+    {
+      "step": "Read source file (raw data rows)",
+      "rows_before": 10800,
+      "rows_after": 9994,
+      "rows_removed": 806,
+      "note": "dropped 806 lines that did not have 21 fields (trailing non-data lines in the public mirror)"
+    },
+    {
+      "step": "Strip whitespace and empty strings",
+      "rows_before": 9994,
+      "rows_after": 9994,
+      "rows_removed": 0,
+      "note": ""
+    },
+    {
+      "step": "Parse dates as MM/DD/YYYY",
+      "rows_before": 9994,
+      "rows_after": 9994,
+      "rows_removed": 0,
+      "note": ""
+    },
+    {
+      "step": "Cast Sales, Quantity, Discount, Profit to numbers",
+      "rows_before": 9994,
+      "rows_after": 9994,
+      "rows_removed": 0,
+      "note": ""
+    },
+    {
+      "step": "Check duplicate order lines and duplicate Row IDs",
+      "rows_before": 9994,
+      "rows_after": 9994,
+      "rows_removed": 0,
+      "note": "1 line(s) repeat every field except Row ID and 0 Row ID(s) repeat; both kept, see README data quality note"
+    },
+    {
+      "step": "Keep rows where Ship Date is on or after Order Date",
+      "rows_before": 9994,
+      "rows_after": 9994,
+      "rows_removed": 0,
+      "note": ""
+    },
+    {
+      "step": "Keep rows with Quantity > 0 and Sales > 0",
+      "rows_before": 9994,
+      "rows_after": 9994,
+      "rows_removed": 0,
+      "note": ""
+    },
+    {
+      "step": "Keep rows with Discount between 0 and 1",
+      "rows_before": 9994,
+      "rows_after": 9994,
+      "rows_removed": 0,
+      "note": ""
+    }
+  ],
+  "overall": {
+    "order_lines": 9994,
+    "orders": 5009,
+    "customers": 793,
+    "products": 1862,
+    "sub_categories": 17,
+    "states": 49,
+    "cities": 531,
+    "first_order_date": "2015-01-03",
+    "last_order_date": "2018-12-30",
+    "total_sales": 2297200.86,
+    "total_profit": 286397.02,
+    "profit_margin_pct": 12.47,
+    "avg_order_value": 458.61,
+    "avg_line_sales": 229.86,
+    "total_units": 37873,
+    "avg_discount_pct": 15.62,
+    "revenue_share_with_discount_pct": 52.64,
+    "loss_line_share_pct": 18.72,
+    "loss_lines": 1871,
+    "total_loss_from_loss_lines": -156131.29
+  },
+  "yearly": [
+    {
+      "Order Year": 2015,
+      "orders": 969,
+      "customers": 595,
+      "sales": 484247.5,
+      "profit": 49543.97,
+      "margin_pct": 10.23,
+      "avg_order_value": 499.74,
+      "sales_growth_pct": NaN,
+      "profit_growth_pct": NaN,
+      "avg_discount_pct": 15.83,
+      "loss_line_share_pct": 18.92
+    },
+    {
+      "Order Year": 2016,
+      "orders": 1038,
+      "customers": 573,
+      "sales": 470532.51,
+      "profit": 61618.6,
+      "margin_pct": 13.1,
+      "avg_order_value": 453.31,
+      "sales_growth_pct": -2.83,
+      "profit_growth_pct": 24.37,
+      "avg_discount_pct": 15.56,
+      "loss_line_share_pct": 18.89
+    },
+    {
+      "Order Year": 2017,
+      "orders": 1315,
+      "customers": 638,
+      "sales": 609205.6,
+      "profit": 81795.17,
+      "margin_pct": 13.43,
+      "avg_order_value": 463.27,
+      "sales_growth_pct": 29.47,
+      "profit_growth_pct": 32.74,
+      "avg_discount_pct": 15.47,
+      "loss_line_share_pct": 18.44
+    },
+    {
+      "Order Year": 2018,
+      "orders": 1687,
+      "customers": 693,
+      "sales": 733215.26,
+      "profit": 93439.27,
+      "margin_pct": 12.74,
+      "avg_order_value": 434.63,
+      "sales_growth_pct": 20.36,
+      "profit_growth_pct": 14.24,
+      "avg_discount_pct": 15.65,
+      "loss_line_share_pct": 18.72
+    }
+  ],
+  "category": [
+    {
+      "Category": "Technology",
+      "sales": 836154.03,
+      "sales_share_pct": 36.4,
+      "profit": 145454.95,
+      "profit_share_pct": 50.79,
+      "margin_pct": 17.4,
+      "orders": 1544,
+      "units": 6939,
+      "avg_discount_pct": 13.23,
+      "loss_line_share_pct": 14.67
+    },
+    {
+      "Category": "Office Supplies",
+      "sales": 719047.03,
+      "sales_share_pct": 31.3,
+      "profit": 122490.8,
+      "profit_share_pct": 42.77,
+      "margin_pct": 17.04,
+      "orders": 3742,
+      "units": 22906,
+      "avg_discount_pct": 15.73,
+      "loss_line_share_pct": 14.7
+    },
+    {
+      "Category": "Furniture",
+      "sales": 741999.8,
+      "sales_share_pct": 32.3,
+      "profit": 18451.27,
+      "profit_share_pct": 6.44,
+      "margin_pct": 2.49,
+      "orders": 1764,
+      "units": 8028,
+      "avg_discount_pct": 17.39,
+      "loss_line_share_pct": 33.66
+    }
+  ],
+  "sub_category": [
+    {
+      "Sub-Category": "Copiers",
+      "Category": "Technology",
+      "sales": 149528.03,
+      "sales_share_pct": 6.51,
+      "profit": 55617.82,
+      "margin_pct": 37.2,
+      "orders": 68,
+      "units": 234,
+      "avg_discount_pct": 16.18,
+      "loss_line_share_pct": 0.0
+    },
+    {
+      "Sub-Category": "Phones",
+      "Category": "Technology",
+      "sales": 330007.05,
+      "sales_share_pct": 14.37,
+      "profit": 44515.73,
+      "margin_pct": 13.49,
+      "orders": 814,
+      "units": 3289,
+      "avg_discount_pct": 15.46,
+      "loss_line_share_pct": 15.3
+    },
+    {
+      "Sub-Category": "Accessories",
+      "Category": "Technology",
+      "sales": 167380.32,
+      "sales_share_pct": 7.29,
+      "profit": 41936.64,
+      "margin_pct": 25.05,
+      "orders": 718,
+      "units": 2976,
+      "avg_discount_pct": 7.85,
+      "loss_line_share_pct": 11.74
+    },
+    {
+      "Sub-Category": "Paper",
+      "Category": "Office Supplies",
+      "sales": 78479.21,
+      "sales_share_pct": 3.42,
+      "profit": 34053.57,
+      "margin_pct": 43.39,
+      "orders": 1191,
+      "units": 5178,
+      "avg_discount_pct": 7.49,
+      "loss_line_share_pct": 0.0
+    },
+    {
+      "Sub-Category": "Binders",
+      "Category": "Office Supplies",
+      "sales": 203412.73,
+      "sales_share_pct": 8.85,
+      "profit": 30221.76,
+      "margin_pct": 14.86,
+      "orders": 1316,
+      "units": 5974,
+      "avg_discount_pct": 37.23,
+      "loss_line_share_pct": 40.25
+    },
+    {
+      "Sub-Category": "Chairs",
+      "Category": "Furniture",
+      "sales": 328449.1,
+      "sales_share_pct": 14.3,
+      "profit": 26590.17,
+      "margin_pct": 8.1,
+      "orders": 576,
+      "units": 2356,
+      "avg_discount_pct": 17.02,
+      "loss_line_share_pct": 38.09
+    },
+    {
+      "Sub-Category": "Storage",
+      "Category": "Office Supplies",
+      "sales": 223843.61,
+      "sales_share_pct": 9.74,
+      "profit": 21278.83,
+      "margin_pct": 9.51,
+      "orders": 777,
+      "units": 3158,
+      "avg_discount_pct": 7.47,
+      "loss_line_share_pct": 19.03
+    },
+    {
+      "Sub-Category": "Appliances",
+      "Category": "Office Supplies",
+      "sales": 107532.16,
+      "sales_share_pct": 4.68,
+      "profit": 18138.01,
+      "margin_pct": 16.87,
+      "orders": 451,
+      "units": 1729,
+      "avg_discount_pct": 16.65,
+      "loss_line_share_pct": 14.38
+    },
+    {
+      "Sub-Category": "Furnishings",
+      "Category": "Furniture",
+      "sales": 91705.16,
+      "sales_share_pct": 3.99,
+      "profit": 13059.14,
+      "margin_pct": 14.24,
+      "orders": 877,
+      "units": 3563,
+      "avg_discount_pct": 13.83,
+      "loss_line_share_pct": 17.45
+    },
+    {
+      "Sub-Category": "Envelopes",
+      "Category": "Office Supplies",
+      "sales": 16476.4,
+      "sales_share_pct": 0.72,
+      "profit": 6964.18,
+      "margin_pct": 42.27,
+      "orders": 249,
+      "units": 906,
+      "avg_discount_pct": 8.03,
+      "loss_line_share_pct": 0.0
+    },
+    {
+      "Sub-Category": "Art",
+      "Category": "Office Supplies",
+      "sales": 27118.79,
+      "sales_share_pct": 1.18,
+      "profit": 6527.79,
+      "margin_pct": 24.07,
+      "orders": 731,
+      "units": 3000,
+      "avg_discount_pct": 7.49,
+      "loss_line_share_pct": 0.0
+    },
+    {
+      "Sub-Category": "Labels",
+      "Category": "Office Supplies",
+      "sales": 12486.31,
+      "sales_share_pct": 0.54,
+      "profit": 5546.25,
+      "margin_pct": 44.42,
+      "orders": 346,
+      "units": 1400,
+      "avg_discount_pct": 6.87,
+      "loss_line_share_pct": 0.0
+    },
+    {
+      "Sub-Category": "Machines",
+      "Category": "Technology",
+      "sales": 189238.63,
+      "sales_share_pct": 8.24,
+      "profit": 3384.76,
+      "margin_pct": 1.79,
+      "orders": 112,
+      "units": 440,
+      "avg_discount_pct": 30.61,
+      "loss_line_share_pct": 38.26
+    },
+    {
+      "Sub-Category": "Fasteners",
+      "Category": "Office Supplies",
+      "sales": 3024.28,
+      "sales_share_pct": 0.13,
+      "profit": 949.52,
+      "margin_pct": 31.4,
+      "orders": 215,
+      "units": 914,
+      "avg_discount_pct": 8.2,
+      "loss_line_share_pct": 5.53
+    },
+    {
+      "Sub-Category": "Supplies",
+      "Category": "Office Supplies",
+      "sales": 46673.54,
+      "sales_share_pct": 2.03,
+      "profit": -1189.1,
+      "margin_pct": -2.55,
+      "orders": 187,
+      "units": 647,
+      "avg_discount_pct": 7.68,
+      "loss_line_share_pct": 17.37
+    },
+    {
+      "Sub-Category": "Bookcases",
+      "Category": "Furniture",
+      "sales": 114880.0,
+      "sales_share_pct": 5.0,
+      "profit": -3472.56,
+      "margin_pct": -3.02,
+      "orders": 224,
+      "units": 868,
+      "avg_discount_pct": 21.11,
+      "loss_line_share_pct": 47.81
+    },
+    {
+      "Sub-Category": "Tables",
+      "Category": "Furniture",
+      "sales": 206965.53,
+      "sales_share_pct": 9.01,
+      "profit": -17725.48,
+      "margin_pct": -8.56,
+      "orders": 307,
+      "units": 1241,
+      "avg_discount_pct": 26.13,
+      "loss_line_share_pct": 63.64
+    }
+  ],
+  "discount": {
+    "lines_at_or_above_20pct": 5050,
+    "sales_share_at_or_above_20pct_pct": 49.08,
+    "profit_from_lines_at_or_above_20pct": -45038.75,
+    "margin_at_or_above_20pct_pct": -4.0,
+    "total_profit_without_those_lines": 331435.77,
+    "profit_change_pct": 15.73,
+    "discount_profit_margin_correlation": -0.864,
+    "discount_profit_correlation": -0.219
+  },
+  "losses": {
+    "loss_lines": 1871,
+    "loss_line_share_pct": 18.72,
+    "total_loss": -156131.29,
+    "loss_sales": 468707.15,
+    "products_with_negative_total_profit": 301,
+    "products_total": 1862,
+    "worst_product": "Cubify CubeX 3D Printer Double Head Print",
+    "worst_product_profit": -8879.97,
+    "states_with_negative_profit": 10,
+    "states_total": 49,
+    "worst_state": "Texas",
+    "worst_state_profit": -25729.36,
+    "best_state": "California",
+    "best_state_profit": 76381.39
+  },
+  "shipping": {
+    "ship_days_profit_margin_correlation": -0.012,
+    "ship_days_discount_correlation": 0.0,
+    "fastest_mode": "Same Day",
+    "fastest_mode_days": 0.04,
+    "slowest_mode": "Standard Class",
+    "slowest_mode_days": 5.01,
+    "mode_with_highest_margin": "First Class",
+    "mode_with_highest_margin_pct": 13.93,
+    "mode_with_lowest_margin": "Standard Class",
+    "mode_with_lowest_margin_pct": 12.08,
+    "orders_5_plus_days_pct": 39.99,
+    "median_ship_days": 4.0
+  },
+  "customers": {
+    "customers": 793,
+    "top_10pct_customers": 79,
+    "top_10pct_profit_share_pct": 57.29,
+    "top_10_customers_profit_share_pct": 17.52,
+    "customers_with_negative_profit": 155,
+    "negative_profit_customers_total_loss": -71224.49,
+    "best_customer": "Top 1 (anonymised)",
+    "best_customer_profit": 8981.32,
+    "worst_customer": "Bottom 1 (anonymised)",
+    "worst_customer_profit": -6626.39
+  },
+  "region": [
+    {
+      "Region": "Central",
+      "sales": 501239.8908,
+      "profit": 39706.3625,
+      "orders": 1175,
+      "states": 13,
+      "avg_discount": 0.24035299182092124,
+      "margin_pct": 7.921628591177566,
+      "sales_share_pct": 21.81959355241323,
+      "avg_discount_pct": 24.035299182092125
+    },
+    {
+      "Region": "East",
+      "sales": 678781.24,
+      "profit": 91522.78,
+      "orders": 1401,
+      "states": 14,
+      "avg_discount": 0.14536516853932585,
+      "margin_pct": 13.483398568882073,
+      "sales_share_pct": 29.548188481496368,
+      "avg_discount_pct": 14.536516853932586
+    },
+    {
+      "Region": "South",
+      "sales": 391721.905,
+      "profit": 46749.4303,
+      "orders": 822,
+      "states": 11,
+      "avg_discount": 0.1472530864197531,
+      "margin_pct": 11.934341609004479,
+      "sales_share_pct": 17.05213992253353,
+      "avg_discount_pct": 14.72530864197531
+    },
+    {
+      "Region": "West",
+      "sales": 725457.8245,
+      "profit": 108418.4489,
+      "orders": 1611,
+      "states": 11,
+      "avg_discount": 0.10933499843896347,
+      "margin_pct": 14.944831420727203,
+      "sales_share_pct": 31.58007804355688,
+      "avg_discount_pct": 10.933499843896346
+    }
+  ],
+  "segment": [
+    {
+      "Segment": "Consumer",
+      "orders": 2586,
+      "customers": 409,
+      "sales": 1161401.345,
+      "profit": 134119.2092,
+      "avg_discount": 0.15814101329223657,
+      "margin_pct": 11.548050101491834,
+      "sales_share_pct": 50.557239685533126,
+      "avg_discount_pct": 15.814101329223657
+    },
+    {
+      "Segment": "Corporate",
+      "orders": 1514,
+      "customers": 236,
+      "sales": 706146.3668,
+      "profit": 91979.134,
+      "avg_discount": 0.15822847682119207,
+      "margin_pct": 13.025505521867398,
+      "sales_share_pct": 30.739426360295795,
+      "avg_discount_pct": 15.822847682119207
+    },
+    {
+      "Segment": "Home Office",
+      "orders": 909,
+      "customers": 148,
+      "sales": 429653.1485,
+      "profit": 60298.6785,
+      "avg_discount": 0.14712843522153674,
+      "margin_pct": 14.034268970334335,
+      "sales_share_pct": 18.70333395417108,
+      "avg_discount_pct": 14.712843522153673
+    }
+  ]
+}

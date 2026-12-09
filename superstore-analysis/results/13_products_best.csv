@@ -1,0 +1,11 @@
+Product ID,Product_Name,Category,Sub_Category,sales,profit,units,lines,avg_discount,margin_pct,avg_discount_pct
+TEC-CO-10004722,Canon imageCLASS 2200 Advanced Copier,Technology,Copiers,61599.82,25199.93,20,5,0.12,40.91,12.0
+OFF-BI-10003527,Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind,Office Supplies,Binders,27453.38,7753.04,31,10,0.24,28.24,24.0
+TEC-CO-10001449,Hewlett Packard LaserJet 3310 Copier,Technology,Copiers,18839.69,6983.88,38,8,0.2,37.07,20.0
+TEC-CO-10003763,Canon PC1060 Personal Laser Copier,Technology,Copiers,11619.83,4570.93,19,4,0.15,39.34,15.0
+TEC-AC-10002049,Plantronics Savi W720 Multi-Device Wireless Headset System,Technology,Accessories,13756.54,4425.34,60,15,0.04,32.17,4.0
+TEC-MA-10001127,"HP Designjet T520 Inkjet Large Format Printer - 24"" Color",Technology,Machines,18374.9,4094.98,12,3,0.17,22.29,16.67
+TEC-MA-10003979,Ativa V4110MDD Micro-Cut Shredder,Technology,Machines,7699.89,3772.95,11,2,0.0,49.0,0.0
+TEC-MA-10001047,"3D Systems Cube Printer, 2nd Generation, Magenta",Technology,Machines,14299.89,3717.97,11,2,0.0,26.0,0.0
+OFF-BI-10001120,Ibico EPK-21 Electric Binding System,Office Supplies,Binders,15875.92,3345.28,13,3,0.33,21.07,33.33
+TEC-MA-10000045,Zebra ZM400 Thermal Label Printer,Technology,Machines,6965.7,3343.54,6,2,0.0,48.0,0.0

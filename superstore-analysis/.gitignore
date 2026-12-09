@@ -1,0 +1,4 @@
+# dataset: not redistributed, see README Licence section
+data/
+__pycache__/
+*.pyc
